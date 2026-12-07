@@ -10,5 +10,7 @@ public class calculadora {
         var value2 = scanner.nextInt();
 
         System.out.printf("%s + %s = %s\n", value1, value2, value1 + value2);
+        
+        scanner.close();
     }
 }

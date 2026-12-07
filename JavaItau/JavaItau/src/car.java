@@ -10,5 +10,7 @@ public class car {
         var canDrive = age >= 18 || (isEmancipated && age >= 16);
 
         System.out.printf("Voçe pode dirigir? (%s) \n", canDrive);
+
+        scanner.close();
     }
 }

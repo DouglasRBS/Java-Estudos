@@ -10,5 +10,7 @@ public class App {
         int age = scanner.nextInt();
 
         System.out.printf("Ola %s sua idade é: %s \n", name, age);
+
+        scanner.close();
     }
 }
